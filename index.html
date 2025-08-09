@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to My Portfolio</h1>
+
+    <a href="#about">
+        <button >
+            About
+        </button>
+    </a>"
+    <a href="#skills">
+        <button>
+            Skills
+        </button>
+    </a>
+    <a href="#projects">
+        <button>
+           Projects
+        </button>
+    </a>
+    <a href="#contact">
+        <button>
+            Contact
+        </button>
+    </a>
+<header>
+    <section id="about">
+        <h1>Shaik Rasool</h1>
+        <img src="myimage.jpg" alt ="A photo of Shaik Rasool" width="200" height="200">
+        <p>I am a Passionate Electrical Engineer along with basic Knowledge in Programming and full stack development </p>
+
+        <p>Iam Currently Pursuing B.Tech in <strong>SVR Engineering College.</strong> Nandyal</p>
+        <p>I have learnt Full stack Development from the Youtube Source.</p>
+        <p>My Hobbies are Playing Cricket, Watching Movies, and Listening to Music.</p>
+       <p>
+    You can 
+    <button type="button" onclick="toggleHtmlLearned()">
+        <strong>Click Here</strong>
+    </button>
+    to Check What I have learnt in HTML
+</p>
+<div id="html-learned" style="display:none; margin-top:10px;">
+    <ul>
+        <li>HTML Structure</li>
+        <li>Headings and Paragraphs</li>
+        <li>Links and Images</li>
+        <li>Lists and Tables</li>
+        <li>Forms and Inputs</li>
+        <li>Semantic Elements</li>
+    </ul>
+</div>
+<script>
+function toggleHtmlLearned() {
+    var info = document.getElementById('html-learned');
+    if (info.style.display === 'none' || info.style.display === '') {
+        info.style.display = 'block';
+    } else {
+        info.style.display = 'none';
+    }
+}
+</script>
+    </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <ol>
+            <li>Python Basics</li>
+            <li>Html Basics</li>
+            <li>CSS Basics</li>
+            <li>Python</li>
+            <li>React</li>
+        </ol>
+    </section>
+    <section id="projects">
+        <h1>My Projects</h1>
+        <table border="1">
+            <tr>
+                <th>Projects</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Electrical Go-Kart</td>
+                <td>Designed and built an eco-friendly Electrical Go-Kart
+                     as a college project. The Go-Kart is powered by a 
+                     rechargeable battery and a DC motor, offering a
+                     clean alternative to traditional fuel-powered 
+                     vehicles. Key features include a lightweight chassis,
+                     efficient braking system, and user-friendly controls.
+                     This project enhanced my skills in circuit design,
+                     battery management, and teamwork..</td>
+            </tr>
+           
+        </table>
+    </section>
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <p>If you would like to get in touch with me using the form below:</p>
+        <form action="<form action="mailto:shaikrasoolonline123@gamil.com" method="post" enctype="text/plain"></form>">
+            <div style="margin-bottom: 18px;">
+                <label for="name">Name:</label>
+                <input type="text">
+            </div>
+            <div style="margin-bottom: 18px;">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div style="margin-bottom: 18px;">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone">
+
+
+            <div style="margin-top:24px;margin-bottom: 18px;">
+                <b>Choose Your Gender:</b><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male" style="margin-right: 20px;">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female" style="margin-right: 20px;">Female</label>
+            </div>
+
+            <b>Select Your Interests:</b>
+            <input type="checkbox" id="guidense" value="guidense">
+            <label for="guidense">Guidance</label>
+            <input type="checkbox" id="chat" value="chat">
+            <label for="chat">Chat</label>
+            <br>
+
+            <label for="Bio">Bio (upto 200 Characters)</label>
+            <input type="text">
+            <br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+<main>
+
+<footer>
+    <p>Copyright &copy; 2023 Shaik Rasool</p>
+    <p>@ 2023 My Portfolio</p>
+</main>
+
+</header>
+    
+</body>
+</html>
